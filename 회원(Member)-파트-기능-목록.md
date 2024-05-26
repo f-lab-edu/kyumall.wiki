@@ -14,8 +14,8 @@
 
 <br/>
 
-- 아이디 찾기
-- 비밀번호 찾기, 비밀번호 재설정
+- [아이디 찾기](https://github.com/f-lab-edu/kyumall/pull/11)
+- [비밀번호 찾기, 비밀번호 재설정](https://github.com/f-lab-edu/kyumall/pull/11)
 
 
 # Admin 기능
