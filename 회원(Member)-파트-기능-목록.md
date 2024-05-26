@@ -8,8 +8,14 @@
 - 약관 조회
 - 회원 가입
 
+## 아이디, 비밀번호 찾기
+### 예상 UI 및 세부 기능
+<img width="974" alt="image" src="https://github.com/f-lab-edu/kyumall/assets/78974381/22e39c4b-75f8-4e7f-8581-e0d9fc78a426">
 
-## 
+<br/>
+
+- 아이디 찾기
+- 비밀번호 찾기, 비밀번호 재설정
 
 
 # Admin 기능
