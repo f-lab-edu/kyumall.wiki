@@ -4,7 +4,7 @@
 <img width="775" alt="image" src="https://github.com/f-lab-edu/kyumall/assets/78974381/2fd02140-2537-457a-b77c-52c0994c96ea">
 
 - 아이디 중복 체크
-- 인증번호 전송, 인증번호 확인
+- [인증번호 전송, 인증번호 확인](https://github.com/f-lab-edu/kyumall/wiki/%EB%B3%B8%EC%9D%B8-%EC%9D%B8%EC%A6%9D-%EB%A9%94%EC%9D%BC-%EB%B0%9C%EC%86%A1,-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%ED%99%95%EC%9D%B8-%EB%A1%9C%EC%A7%81)
 - 약관 조회
 - 회원 가입
 
