@@ -1,12 +1,21 @@
-# Client
-## 카테고리 조회
+# 1. 상품(prodcut) 파트 소개
+> 상품 파트란, 쇼핑몰의 상품과 연관된 기능을 모아놓은 파트로, `카테고리(category)`, `상품(product)`, `상품댓글(comment)`, `장바구니(cart)`, `재고(stock)`를 모아놓은 파트 입니다.
+
+# 2. 세부 파트 목록
+- `카테고리(category)`
+- `상품(product)`
+- `상품댓글(comment)`
+- `장바구니(cart)`
+- `재고(stock)`
+
+# 3. 세부파트
+## 3-1. 카테고리 (category)
+### 3-1-1. client 기능
+- UI
 <img width="820" alt="image" src="https://github.com/f-lab-edu/kyumall/assets/78974381/522ac1e4-9e53-46b5-b633-8a0d65eb2a32">
 
-- [카테고리 조회](https://github.com/f-lab-edu/kyumall/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
-- 카테고리에 해당하는 상품 조회
+- 기능 목록
+  - [카테고리 조회](https://github.com/f-lab-edu/kyumall/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
+  - 카테고리에 해당하는 상품 조회
 
-
-# Admin
-## 카테고리 관리
-
-## 상품 관리
+### 3-1-2. Admin 기능
