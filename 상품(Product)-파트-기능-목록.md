@@ -12,10 +12,11 @@
 ## 3-1. 카테고리 (category)
 ### 3-1-1. client 기능
 - UI
-<img width="820" alt="image" src="https://github.com/f-lab-edu/kyumall/assets/78974381/522ac1e4-9e53-46b5-b633-8a0d65eb2a32">
+
+  <img width="820" alt="image" src="https://github.com/f-lab-edu/kyumall/assets/78974381/522ac1e4-9e53-46b5-b633-8a0d65eb2a32">
 
 - 기능 목록
   - [카테고리 조회](https://github.com/f-lab-edu/kyumall/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
-  - 카테고리에 해당하는 상품 조회
+  - [카테고리에 해당하는 상품 조회](https://github.com/f-lab-edu/kyumall/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EC%97%90-%ED%95%B4%EB%8B%B9%ED%95%98%EB%8A%94-%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C)
 
 ### 3-1-2. Admin 기능
