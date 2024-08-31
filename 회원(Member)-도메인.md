@@ -26,3 +26,13 @@
   - 약관ID로 약관 상세 조회
   - 약관 상세 수정
 
+# ERD
+<img width="989" alt="image" src="https://github.com/user-attachments/assets/058a11e4-152f-4504-a353-42b62b93e74e">
+
+# 고민사항
+## 본인인증의 보안을 강화할 수 있는 조치
+1. 시도 횟수 검증, 인증 유효 시간
+ 
+
+2. 인증메일발송 시 생성된 암호코드를 같이 검증
+
