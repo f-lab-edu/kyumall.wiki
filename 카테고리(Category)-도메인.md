@@ -53,5 +53,5 @@
 
 이러한 카테고리 데이터의 특성을 고려하여, 매번 캐시를 추가/수정할 경우 매번 캐시를 만료시키는 것이 아닌, **관리자가 데이터 수정이 전부 끝난 이후 직접 `반영하기` 버튼을 클릭하여 한번에 캐시가 만료될 수 있도록** 하였습니다. 이를 통해, **수정된 데이터가 Client 에게 반영될 시점을 관리자가 선택할 수 있고, 캐시 Hit율을 증가시킬 수 있었습니다.**
 
-<img width="829" alt="image" src="https://github.com/user-attachments/assets/4995fc44-0afe-45bf-bec2-428c508283be">
+<img width="847" alt="image" src="https://github.com/user-attachments/assets/2429de68-cc7e-4f8a-8d9d-1d8da741a6e6">
 
